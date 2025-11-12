@@ -1,0 +1,19 @@
+{
+  "name": "fid-onchain-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@thirdweb-dev/react": "^5.29.0",
+    "@thirdweb-dev/chains": "^5.29.0",
+    "thirdweb": "^5.28.0",
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}

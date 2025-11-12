@@ -1,0 +1,34 @@
+export default function Home() {
+  return (
+    <main
+      style={{
+        height: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        background: "radial-gradient(circle at top, #2b0045, #000)",
+        color: "white",
+        textAlign: "center",
+        fontFamily: "sans-serif",
+      }}
+    >
+      <h1>🚀 FID ONCHAIN MiniApp</h1>
+      <p>Mint your onchain identity and share on Farcaster!</p>
+      <a
+        href="/api/frame"
+        style={{
+          marginTop: "1rem",
+          background: "linear-gradient(90deg, #5f00ff, #9d00ff)",
+          padding: "0.7rem 1.5rem",
+          borderRadius: "10px",
+          color: "#fff",
+          textDecoration: "none",
+          fontWeight: "bold",
+        }}
+      >
+        Open Frame
+      </a>
+    </main>
+  );
+}
